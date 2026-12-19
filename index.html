@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Tsigemariam Tilahun, 3rd-year Information Systems student at Wollo University, Kombolcha Institute of Technology.">
+  <title>Tsigemariam Tilahun | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">Tsigemariam<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" id="greeting">Hello, welcome!</p>
+          <h1>I'm <span class="gradient-text">Tsigemariam Tilahun</span></h1>
+          <p class="role">3rd-year Information Systems student</p>
+          <p class="lead">Wollo University, Kombolcha Institute of Technology. I'm focusing on web development, databases and networking, and I want to build helpful, innovative systems.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View my projects</a>
+            <a href="#contact" class="btn btn-outline">Contact me</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/profile.png" alt="Portrait of Tsigemariam Tilahun smiling, wearing a white dress in a bright hallway" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="about-text">I'm Tsigemariam Tilahun, a 3rd-year Information Systems student at Wollo University, Kombolcha Institute of Technology. I am currently focusing on web development, databases, and networking. My goal is to become a skilled developer who builds helpful, innovative systems.</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Web development</h3>
+            <p>Building responsive, accessible pages with HTML, CSS, and JavaScript.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🗄️</div>
+            <h3>Databases</h3>
+            <p>Designing and organizing data so systems can store and find it quickly.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📡</div>
+            <h3>Networking</h3>
+            <p>Understanding how connected systems communicate.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <ul class="skills-list" id="skillsList">
+          <li class="skill"><span class="skill-name">HTML</span><span class="level">Beginner</span></li>
+          <li class="skill"><span class="skill-name">CSS</span><span class="level">Beginner</span></li>
+          <li class="skill"><span class="skill-name">JavaScript</span><span class="level">Beginner</span></li>
+          <li class="skill"><span class="skill-name">SQL</span><span class="level">Beginner</span></li>
+          <li class="skill"><span class="skill-name">Git</span><span class="level">Beginner</span></li>
+          <li class="skill"><span class="skill-name">Java</span><span class="level">Beginner</span></li>
+          <li class="skill"><span class="skill-name">C++</span><span class="level">Beginner</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="database">Database</button>
+        </div>
+
+        <div class="card-grid" id="projectGrid">
+          <article class="card project" data-category="database">
+            <div class="project-banner banner-db" role="img" aria-label="Illustration of a database table for the hospital project">🏥</div>
+            <h3>Hospital Management System</h3>
+            <p>A software application designed to manage hospital activities, including patient registration, appointments, medical records, billing, and staff information, making hospital services more efficient and organized.</p>
+            <p class="tags"><span>SQL</span></p>
+            <button class="btn btn-small" data-modal="hospital">View details</button>
+          </article>
+
+          <article class="card project" data-category="web">
+            <div class="project-banner banner-web" role="img" aria-label="Illustration of a web page for the portfolio project">💻</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>This responsive website presenting my background, skills, education and projects, with a mobile menu, dark/light mode, project filtering and a validated contact form.</p>
+            <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+            <button class="btn btn-small" data-modal="portfolio">View details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="section alt">
+      <div class="container">
+        <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+        <ol class="timeline">
+          <li>
+            <h3>Memhir Akalewold Secondary</h3>
+            <p>Previous education.</p>
+          </li>
+          <li>
+            <h3>Wollo University: Kombolcha Institute of Technology</h3>
+            <p>Department of Information System · 3rd Year</p>
+          </li>
+          <li>
+            <h3>In progress</h3>
+            <p>I am currently focused on building my knowledge, strengthening my technical skills, and gaining experience through academic projects. I look forward to adding future milestones here.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Get in <span class="gradient-text">touch</span></h2>
+          <ul class="contact-list">
+            <li>📧 <a href="mailto:tsigemariyamtilahun862@gmail.com">tsigemariyamtilahun862@gmail.com</a></li>
+            <li>💻 <a href="https://github.com/tsita2121" target="_blank" rel="noopener noreferrer">github.com/tsita2121</a></li>
+            <li>✈️ <a href="https://t.me/Tsita9770" target="_blank" rel="noopener noreferrer">@Tsita9770 on Telegram</a></li>
+            <li>📍 Kombolcha, Ethiopia</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required minlength="2" autocomplete="name">
+            <small class="error" id="nameError" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+            <small class="error" id="emailError" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <small class="error" id="messageError" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="success" id="formSuccess" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PROJECT DETAILS MODAL ===== -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close details">&times;</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalBody"></p>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Tsigemariam Tilahun · Wollo University, Kombolcha Institute of Technology</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
